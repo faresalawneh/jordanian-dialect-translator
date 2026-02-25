@@ -1,0 +1,13 @@
+# Virtual environments
+.venv/
+.venv-1/
+.venv-2/
+venv/
+
+# Model folders (too large for GitHub)
+jordanian_to_fusha_model/
+ara_dialect_model/
+
+# Python cache
+__pycache__/
+*.pyc
